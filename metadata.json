@@ -1,0 +1,6 @@
+{
+  "name": "Gold Clean - Official Links",
+  "description": "الصفحة الرسمية لروابط شركة جولد كلين (Gold Clean) - المتجر الإلكتروني، سابقة الأعمال، ومنصات التواصل الاجتماعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
